@@ -53,6 +53,20 @@ A networking simulation project demonstrating communication through TCP header m
 A Java desktop application for expense management using Swing and MySQL.
 
 ---
+## 🏆 Certifications & Achievements
+
+### ☁️ AWS Badges
+- [AWS Academy Graduate – Generative AI Foundations](https://www.credly.com/badges/1f9714b0-99e3-4426-8d77-9a8ca392577b/public_url)
+- [AWS SimuLearn – AI Practitioner](https://www.credly.com/badges/2d1933ee-f4c7-4b8e-b4ca-fe93a16725b0/public_url)
+
+### 🎓 NPTEL Certifications
+- **Statistical Learning for Reliability Analysis** — Elite | IIT Kharagpur | 2025
+- **Introduction to Internet of Things** — Elite | IIT Kharagpur | 2026
+- **Responsible & Safe AI Systems** — Elite | IIIT Hyderabad | 2026
+
+### 💻 Infosys Springboard
+- **Associate in IT Foundation Skills (Java)** — Infosys | December 2026
+
 
 ## 🌐 Connect With Me
 
